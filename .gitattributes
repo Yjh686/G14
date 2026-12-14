@@ -1,0 +1,12 @@
+# 交付文档（PDF / Word / PPT）与所有二进制资源一律按二进制处理，避免行尾转换损坏文件
+*.pdf   binary
+*.docx  binary
+*.pptx  binary
+*.xlsx  binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.woff  binary
+*.woff2 binary
